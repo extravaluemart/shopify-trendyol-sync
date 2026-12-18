@@ -1,12 +1,12 @@
 {
-  "last_sync": "2026-12-18T04:42:36Z",
+  "last_sync": "2026-12-18T11:00:39Z",
   "synced_count": 121,
   "failed_count": 0,
   "total_with_barcode": 121,
   "total_without_barcode": 6,
   "batch_ids": [
-    "739af334-fa9d-11f1-9395-0aa80874fd2d-1797583358",
-    "73d7875f-fa9d-11f1-b858-92a93d4a4b0a-1797583358"
+    "43d90c80-fad2-11f1-872f-4617764c013b-1797606041",
+    "441467b5-fad2-11f1-9395-0aa80874fd2d-1797606041"
   ],
   "unsynced_products": [
     {
@@ -59,7 +59,7 @@
     }
   ],
   "status": "success",
-  "last_order_check": "2026-12-18T04:42:36Z",
+  "last_order_check": "2026-12-18T11:00:39Z",
   "trendyol_orders_processed": 0,
   "trendyol_items_adjusted": 0,
   "trendyol_adjustment_log": [],
