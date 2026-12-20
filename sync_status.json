@@ -1,12 +1,12 @@
 {
-  "last_sync": "2026-12-20T15:08:44Z",
+  "last_sync": "2026-12-20T19:30:25Z",
   "synced_count": 121,
   "failed_count": 0,
   "total_with_barcode": 121,
-  "total_without_barcode": 6,
+  "total_without_barcode": 8,
   "batch_ids": [
-    "40783406-fc87-11f1-8181-ae6bb2317e1f-1797793725",
-    "40cee038-fc87-11f1-a8ae-1ea7f2c5d99e-1797793726"
+    "cf7e3dac-fcab-11f1-8a02-9ab430c2885e-1797809427",
+    "cfb07086-fcab-11f1-94d2-ce0c8479635d-1797809427"
   ],
   "unsynced_products": [
     {
@@ -56,10 +56,26 @@
       "shopify_price": 40.0,
       "trendyol_price": 58.0,
       "reason": "No barcode"
+    },
+    {
+      "title": "Nature to Nurture In Between All Day Freshness Deodorant 40ml — Gentle Deodorant for Tweens | UAE",
+      "variant": "40ML",
+      "sku": "-",
+      "shopify_price": 40.0,
+      "trendyol_price": 58.0,
+      "reason": "No barcode"
+    },
+    {
+      "title": "TendeRoo Baby Aqua Shake UV Sunscreen SPF 50 PA+++ 40ml — Lightweight Water & Sweat Resistant Kids Sunscreen | UAE",
+      "variant": "40ML",
+      "sku": "-",
+      "shopify_price": 40.0,
+      "trendyol_price": 58.0,
+      "reason": "No barcode"
     }
   ],
   "status": "success",
-  "last_order_check": "2026-12-20T15:08:44Z",
+  "last_order_check": "2026-12-20T19:30:25Z",
   "trendyol_orders_processed": 0,
   "trendyol_items_adjusted": 0,
   "trendyol_adjustment_log": [],
