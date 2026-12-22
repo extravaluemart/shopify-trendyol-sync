@@ -1,12 +1,12 @@
 {
-  "last_sync": "2026-12-22T08:44:20Z",
-  "synced_count": 121,
+  "last_sync": "2026-12-22T16:33:05Z",
+  "synced_count": 126,
   "failed_count": 0,
-  "total_with_barcode": 121,
-  "total_without_barcode": 8,
+  "total_with_barcode": 126,
+  "total_without_barcode": 3,
   "batch_ids": [
-    "e231483d-fde3-11f1-b858-92a93d4a4b0a-1797943461",
-    "e26b6aae-fde3-11f1-8593-86fab04f9e88-1797943462"
+    "5e32360d-fe25-11f1-9258-1eb442976c99-1797971587",
+    "5e6eca0d-fe25-11f1-b6c6-b6eb3593840e-1797971587"
   ],
   "unsynced_products": [
     {
@@ -18,32 +18,8 @@
       "reason": "No barcode"
     },
     {
-      "title": "Hegerbaby KiddieTeeth Defender Fluoride Toothpaste 60g — Orange, with Probiotics & Vitamin C | UAE",
-      "variant": "1",
-      "sku": "-",
-      "shopify_price": 30.0,
-      "trendyol_price": 45.5,
-      "reason": "No barcode"
-    },
-    {
-      "title": "Tiny Buds BuuBuu Digital Thermometer — Fast & Accurate Baby and Kids Thermometer | UAE",
-      "variant": "1 Pc",
-      "sku": "-",
-      "shopify_price": 30.0,
-      "trendyol_price": 45.5,
-      "reason": "No barcode"
-    },
-    {
       "title": "Tiny Buds I Love You Natural Massage Oil 60ml — Gentle Moisturising Baby Massage Oil | UAE",
       "variant": "60 ML",
-      "sku": "-",
-      "shopify_price": 30.0,
-      "trendyol_price": 45.5,
-      "reason": "No barcode"
-    },
-    {
-      "title": "Tenderoo Baby Cologne Dreamy Orchard — Gentle Alcohol-Free Baby Fragrance | UAE",
-      "variant": "50ml",
       "sku": "-",
       "shopify_price": 30.0,
       "trendyol_price": 45.5,
@@ -56,26 +32,10 @@
       "shopify_price": 40.0,
       "trendyol_price": 58.0,
       "reason": "No barcode"
-    },
-    {
-      "title": "Nature to Nurture In Between All Day Freshness Deodorant 40ml — Gentle Deodorant for Tweens | UAE",
-      "variant": "40ML",
-      "sku": "-",
-      "shopify_price": 40.0,
-      "trendyol_price": 58.0,
-      "reason": "No barcode"
-    },
-    {
-      "title": "TendeRoo Baby Aqua Shake UV Sunscreen SPF 50 PA+++ 40ml — Lightweight Water & Sweat Resistant Kids Sunscreen | UAE",
-      "variant": "40ML",
-      "sku": "-",
-      "shopify_price": 40.0,
-      "trendyol_price": 58.0,
-      "reason": "No barcode"
     }
   ],
   "status": "success",
-  "last_order_check": "2026-12-22T08:44:20Z",
+  "last_order_check": "2026-12-22T16:33:05Z",
   "trendyol_orders_processed": 0,
   "trendyol_items_adjusted": 0,
   "trendyol_adjustment_log": [],
